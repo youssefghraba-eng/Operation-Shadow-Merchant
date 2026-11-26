@@ -1,8 +1,6 @@
 
 [README.md](https://github.com/user-attachments/files/35472641/README.md)
 
-<img width="2400" height="3000" alt="Operation_Shadow_Merchant_Visuel" src="https://github.com/user-attachments/assets/facdcbca-c48c-4164-be4c-38d4e13c9f84" />
-
 
 # Operation Shadow Merchant — Cyber Financial Crime Lab
 
@@ -11,6 +9,8 @@
 ![Stack](https://img.shields.io/badge/Stack-ezrules%20%7C%20Wazuh%20%7C%20SQL%20%7C%20Python-0969da)
 ![Platform](https://img.shields.io/badge/Platform-Hyper--V-5c2d91)
 ![AI Governance](https://img.shields.io/badge/AI-Human--in--the--Loop-f59e0b)
+
+<img width="2400" height="3000" alt="Operation_Shadow_Merchant_Visuel" src="https://github.com/user-attachments/assets/facdcbca-c48c-4164-be4c-38d4e13c9f84" />
 
 > **De 3 alertes isolées à 1 réseau démantelé : l'IA propose, l'analyste décide.**
 
