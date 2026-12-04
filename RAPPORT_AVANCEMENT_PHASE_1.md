@@ -1,3 +1,4 @@
+
 # 📋 Rapport d'avancement — Phase 1
 
 ## Operation Shadow Merchant · Infrastructure, données et règles de détection ezrules
@@ -212,6 +213,8 @@ if $amount_mad > 20000:
 - `return !HOLD` : le signe `!` désigne une **décision** (*outcome*).
 - La ligne qui suit le `if` commence par une **tabulation** (obligatoire pour ezrules).
 
+  <img width="1535" height="1002" alt="Capture d&#39;écran 2026-11-27 223516" src="https://github.com/user-attachments/assets/7e99c4f9-204b-4511-8029-62b211122efe" />
+
 ### 7.2 Le cycle de vie d'une règle
 
 Une règle ne s'applique pas dès sa création. Elle passe par plusieurs états :
@@ -284,6 +287,10 @@ curl -s -X POST http://127.0.0.1:8888/api/v2/rules/11/promote \
 | 11 | `shadow_merchant_high_amount` | `amount_mad > 20000` | `HOLD` | ✅ **active** |
 | 12 | `shadow_merchant_high_kyc` | `kyc_risk_score > 80` | `HOLD` | ✅ **active** |
 
+<img width="1498" height="147" alt="Capture d&#39;écran 2026-11-27 223954" src="https://github.com/user-attachments/assets/69cf175c-fab9-4a29-a2d2-b7ed61509f1d" />
+
+
+
 > Les règles **1 à 10** sont des règles de démonstration fournies avec ezrules (déjà `active`). Elles restent en place et seront prises en compte lors des tests.
 
 ### 7.4 Partie B — Recréation par l'interface web
@@ -354,6 +361,10 @@ if $channel == "SWIFT" and $country_code != "MA" and $amount_mad > 15000:
 | `shadow_merchant_high_amount` | Montant anormalement élevé | B (commerçant) |
 | `shadow_merchant_high_kyc` | Client à risque KYC élevé | C (société) |
 | `shadow_merchant_cross_border_swift` | Flux international sensible | C (société) |
+
+
+<img width="1488" height="220" alt="Capture d&#39;écran 2026-11-27 224420" src="https://github.com/user-attachments/assets/c418ee42-6166-42fd-9212-b7be02f495e0" />
+
 
 > 📌 Ces trois règles forment une **base de départ**. Les règles ciblant précisément le fractionnement (montants entre 8 500 et 9 999 MAD sur le canal Wallet) et le pic nocturne du commerçant seront ajoutées dans la phase suivante, après la première série de tests.
 
